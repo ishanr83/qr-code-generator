@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.png
+logs/
+qr_codes/
+.DS_Store
